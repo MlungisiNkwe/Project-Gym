@@ -1,0 +1,13 @@
+C:\Users\nhlan\source\repos\Project_Gym\obj\Debug\Project_Gym.csproj.AssemblyReference.cache
+C:\Users\nhlan\source\repos\Project_Gym\obj\Debug\Project_Gym.Login.resources
+C:\Users\nhlan\source\repos\Project_Gym\obj\Debug\Project_Gym.Properties.Resources.resources
+C:\Users\nhlan\source\repos\Project_Gym\obj\Debug\Project_Gym.frmRegistration.resources
+C:\Users\nhlan\source\repos\Project_Gym\obj\Debug\Project_Gym.csproj.GenerateResource.cache
+C:\Users\nhlan\source\repos\Project_Gym\obj\Debug\Project_Gym.csproj.CoreCompileInputs.cache
+C:\Users\nhlan\source\repos\Project_Gym\obj\Debug\Project_Gym.Delete.resources
+C:\Users\nhlan\source\repos\Project_Gym\obj\Debug\Project_Gym.frmSearch.resources
+C:\Users\nhlan\source\repos\Project_Gym\bin\Debug\Project_Gym.exe.config
+C:\Users\nhlan\source\repos\Project_Gym\bin\Debug\Project_Gym.exe
+C:\Users\nhlan\source\repos\Project_Gym\bin\Debug\Project_Gym.pdb
+C:\Users\nhlan\source\repos\Project_Gym\obj\Debug\Project_Gym.exe
+C:\Users\nhlan\source\repos\Project_Gym\obj\Debug\Project_Gym.pdb
